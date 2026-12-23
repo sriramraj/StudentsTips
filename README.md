@@ -21,9 +21,9 @@ A community-maintained, **open-source hub of free learning and career resources*
 
 ## How to Contribute (PRs Welcome!)
 Whether you are a student making your very first Pull Request or an experienced professional sharing a tip:
-1. Open **[StudentsTips](https://github.com/<YOUR-GITHUB-USERNAME>/StudentsTips)**.
+1. Open **[StudentsTips](https://github.com/studentstips/StudentsTips)**.
 2. Check the **Issues** tab for tasks labeled **`good first issue`**.
-3. Fork the repository, make your update following `CONTRIBUTING.md`, and submit a Pull Request!
+3. Fork the repository, make your update following `contributing.md` , and submit a Pull Request!
 
 ---
 
