@@ -61,5 +61,5 @@ Beyond global providers, India has a fast-growing ecosystem of **Indic (Indian-l
 * **Hallucination:** When an AI sounds completely confident about an incorrect fact—verify important numbers, links, and dates.
 
 ---
-
+We will be adding more LLM and AI tools in coming weeks. Feel free to add any new AI tools that are useful for students
 > Explore more free guides, certifications, and resume templates at [StudentsTips](https://github.com/studentstips/StudentsTips) | [studentstips.com](https://studentstips.com)
