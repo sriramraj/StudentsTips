@@ -1,34 +1,49 @@
 # AI & Machine Learning Certifications
 
-A curated list of Artificial Intelligence, Generative AI, and ML credentials—organized for **Students** and **Engineers / Working Professionals**.
+A structured guide to AI credentials—split into **genuinely free certifications** (no paywall for the badge/certificate) and **must-have certifications for students** (highest resume value for internships and entry-level roles), with clear **prerequisites** for every entry.
 
-> **Note:** Prices and free-certificate policies change often. "Free" means the learning content and badge/certificate are available at no cost; "Free to audit" means videos are free, while the verified certificate requires payment.
-
----
-
-## For Students & Freshers (Start Here)
-
-| Certification / Course | Provider / Company | Cost | Level | Est. Time | Why It's Useful |
-| :--- | :--- | :--- | :--- | :--- | :--- |
-| **YUVA AI for ALL** | IndiaAI / Govt of India | `Free` | Beginner | ~4.5 hours | Government-backed foundation in AI basics, planning with AI, and ethics. |
-| **AI Fluency for Students** | Anthropic | `Free` | Beginner | 2–10 hours | Covers responsible AI, automation, critical thinking, and AI literacy. |
-| **AI Fundamentals (SkillsBuild)** | IBM SkillsBuild | `Free` | Beginner | Self-paced | Covers ML, NLP, computer vision, and AI ethics with a shareable Credly badge. |
-| **Intro to Machine Learning** | Kaggle Learn | `Free` | Beginner | 3–5 hours | Fast, code-first Python notebooks ideal for CS/engineering resumes. |
-| **Machine Learning with Python** | freeCodeCamp | `Free` | Intermediate | ~300 hours | Nonprofit TensorFlow curriculum with 5 required portfolio projects. |
+> **Note:** Free-certificate policies and exam fees change periodically. Always check the official provider page before enrolling.
 
 ---
 
-## For Engineers & Working Professionals
+## 1. Free AI Certifications (No Cost for Course + Credential)
 
-| Certification / Course | Provider / Company | Cost | Level | Est. Time | Best Career Focus |
+Best for anyone starting from scratch or building verified AI literacy without spending money.
+
+| Certification / Course | Provider / Company | Prerequisites | Level | Est. Time | Credential |
 | :--- | :--- | :--- | :--- | :--- | :--- |
-| **Introduction to Generative AI** | Google Cloud | `Free` | Beginner | 2–10 hours | Fast, credible overview of LLMs, prompt engineering, and GenAI architectures. |
-| **Fundamentals of ML & AI** | AWS | `Free` | Mixed | < 2 hours | Concise grounding in AWS AI/ML services and applied GenAI. |
-| **AWS Artificial Intelligence Practitioner** | AWS | `Free course` (`Paid exam`) | Beginner–Int. | 2–10 hours | Responsible AI, model optimization, AI security, and prompt engineering. |
-| **Building with the Claude API & MCP** | Anthropic Academy | `Free` | Technical | 8+ hours | Practical track for engineers building LLM integrations, APIs, and MCP workflows. |
-| **Hugging Face Agents Course** | Hugging Face | `Free` | Technical | Self-paced | Hands-on engineering skills for building and deploying AI agents. |
+| **YUVA AI for ALL** | IndiaAI / Govt of India | None (no coding or math required) | Beginner | ~4.5 hours | Free Govt. Certificate |
+| **Elements of AI** | University of Helsinki & MinnaLearn | None (no complicated math or programming) | Beginner | Self-paced | Free Digital Certificate |
+| **AI Fundamentals (SkillsBuild)** | IBM SkillsBuild | None | Beginner | Self-paced | Free Credly Digital Badge |
+| **Introduction to Generative AI** | Google Cloud / Google Skills | None | Beginner | ~45 mins – 2 hrs | Free Completion Badge |
+| **AI Classroom Foundation Course** | Jio Institute / JioPC | None (available in 12 languages) | Beginner | 4 weeks (self-paced) | Free Completion Badge |
+| **AI Fluency for Students** | Anthropic | None | Beginner | 2–10 hours | Free Certificate / Badge |
+| **Intro to Machine Learning** | Kaggle Learn | Basic Python helpful | Beginner | 3–5 hours | Free Certificate |
+| **Hugging Face Agents Course** | Hugging Face | Basic Python & LLM familiarity | Beginner–Int. | ~3–4 hrs/week | Free Certification |
+| **Building with the Claude API & MCP** | Anthropic Academy | Basic programming / API concepts | Technical | 8+ hours | Free Completion Certificate |
+| **Machine Learning with Python** | freeCodeCamp | Basic Python & high school math | Intermediate | ~300 hours | Free Verified Certificate |
+
+---
+
+## 2. Must-Have AI Certifications for Students (Highest Resume Value)
+
+These carry strong recognition with recruiters, universities, and technical hiring teams. Some are free, while others have optional or paid proctored exams.
+
+| Certification / Course | Provider / Company | Cost | Prerequisites | Why It's a Must for Students |
+| :--- | :--- | :--- | :--- | :--- |
+| **Artificial Intelligence Fundamentals** | IBM SkillsBuild | `Free` | None | Strongest fully free credential covering ML, NLP, computer vision, and AI ethics. |
+| **NPTEL: Introduction to Machine Learning** | NPTEL / SWAYAM (IIT & IISc) | `Free course` (`₹1,000` optional exam) | Basic Python, probability & linear algebra | Proctored invigilated exam from IIT/IISc faculty; widely respected on Indian campus resumes. |
+| **AWS Certified AI Practitioner** | Amazon Web Services (AWS) | `Free course` (`Paid exam`) | General cloud/IT familiarity helpful (no coding required) | Industry-recognized cloud AI credential covering responsible AI, security, and prompting. |
+| **Microsoft Azure AI Fundamentals (AI-901)** | Microsoft | `Free course` (`Paid exam`) | Basic familiarity with cloud concepts | Validates core AI workloads on Azure; great entry point for engineering & IT students. |
+| **Machine Learning with Python** | freeCodeCamp | `Free` | Basic Python programming | Requires building 5 real TensorFlow projects—gives students an actual portfolio, not just a badge. |
+
+---
+
+## Recommended Path by Student Background
+* **Non-Technical / Arts / Commerce / 1st Year:** Start with *YUVA AI for ALL* → *Google Introduction to Generative AI* → *IBM AI Fundamentals*.
+* **CS / Engineering / Data Science:** Start with *Kaggle Intro to Machine Learning* → *freeCodeCamp ML with Python* → *NPTEL* or *AWS/Azure AI Fundamentals*.
 
 ---
 
 ## How to Contribute
-Know a great free AI course or want to flag one that moved behind a paywall? Open a Pull Request following [CONTRIBUTING.md](../CONTRIBUTING.md)!
+Want to add a certification, update a prerequisite, or flag a price change? Open a Pull Request following [CONTRIBUTING.md](../CONTRIBUTING.md)!
