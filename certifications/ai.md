@@ -12,10 +12,10 @@ Best for anyone starting from scratch or building verified AI literacy without s
 
 | Certification / Course | Provider / Company | Prerequisites | Level | Est. Time | Credential |
 | :--- | :--- | :--- | :--- | :--- | :--- |
-| **YUVA AI for ALL** | IndiaAI / Govt of India | None (no coding or math required) | Beginner | ~4.5 hours | Free Govt. Certificate |
-| **Elements of AI** | University of Helsinki & MinnaLearn | None (no complicated math or programming) | Beginner | Self-paced | Free Digital Certificate |
-| **AI Fundamentals (SkillsBuild)** | IBM SkillsBuild | None | Beginner | Self-paced | Free Credly Digital Badge |
-| **Introduction to Generative AI** | Google Cloud / Google Skills | None | Beginner | ~45 mins – 2 hrs | Free Completion Badge |
+| [**YUVA AI for ALL**](https://www.skillindiadigital.gov.in/courses/detail/4dc1218c-e495-452c-b555-aa67ae23cdc3)| IndiaAI / Govt of India | None (no coding or math required) | Beginner | ~4.5 hours | Free Govt. Certificate |
+| [**Elements of AI**](https://www.elementsofai.com/) | University of Helsinki & MinnaLearn | None (no complicated math or programming) | Beginner | Self-paced | Free Digital Certificate |
+| [**AI Fundamentals (SkillsBuild)**](https://skillsbuild.org/) | IBM SkillsBuild | None | Beginner | Self-paced | Free Credly Digital Badge |
+|[**Introduction to Generative AI**](https://www.skills.google/course_templates/536)| Google Cloud / Google Skills | None | Beginner | ~45 mins – 2 hrs | Free Completion Badge |
 | **AI Classroom Foundation Course** | Jio Institute / JioPC | None (available in 12 languages) | Beginner | 4 weeks (self-paced) | Free Completion Badge |
 | **AI Fluency for Students** | Anthropic | None | Beginner | 2–10 hours | Free Certificate / Badge |
 | **Intro to Machine Learning** | Kaggle Learn | Basic Python helpful | Beginner | 3–5 hours | Free Certificate |
@@ -32,7 +32,7 @@ These carry strong recognition with recruiters, universities, and technical hiri
 | Certification / Course | Provider / Company | Cost | Prerequisites | Why It's a Must for Students |
 | :--- | :--- | :--- | :--- | :--- |
 | **Artificial Intelligence Fundamentals** | IBM SkillsBuild | `Free` | None | Strongest fully free credential covering ML, NLP, computer vision, and AI ethics. |
-| **NPTEL: Introduction to Machine Learning** | NPTEL / SWAYAM (IIT & IISc) | `Free course` (`₹1,000` optional exam) | Basic Python, probability & linear algebra | Proctored invigilated exam from IIT/IISc faculty; widely respected on Indian campus resumes. |
+|[**NPTEL: Introduction to Machine Learning**](https://nptel.ac.in/courses/106106139) | NPTEL / SWAYAM (IIT & IISc) | `Free course` (`₹1,000` optional exam) | Basic Python, probability & linear algebra | Proctored invigilated exam from IIT/IISc faculty; widely respected on Indian campus resumes. |
 | **AWS Certified AI Practitioner** | Amazon Web Services (AWS) | `Free course` (`Paid exam`) | General cloud/IT familiarity helpful (no coding required) | Industry-recognized cloud AI credential covering responsible AI, security, and prompting. |
 | **Microsoft Azure AI Fundamentals (AI-901)** | Microsoft | `Free course` (`Paid exam`) | Basic familiarity with cloud concepts | Validates core AI workloads on Azure; great entry point for engineering & IT students. |
 | **Machine Learning with Python** | freeCodeCamp | `Free` | Basic Python programming | Requires building 5 real TensorFlow projects—gives students an actual portfolio, not just a badge. |
