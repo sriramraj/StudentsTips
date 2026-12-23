@@ -2,12 +2,12 @@
 
 A community-maintained, **open-source hub of free learning and career resources** built for **students, freshers, and working professionals**. Star a repo to save it, fork it for your own study checklist, or open a Pull Request to help others!
 
-> **Explore more guides, tips, and downloadable resources:** [studentstips.com](https://studentstips.com)
+> **Explore more guides, tips, and downloadable resources:** [studentstips.com](https://www.studentstips.com)
 
 ---
 
 ## Featured Repository
-* **[StudentsTips](https://github.com/<YOUR-GITHUB-USERNAME>/StudentsTips)** — Curated **free AI, Networking, and Quantum Computing certifications** (with clear prerequisites), ATS-friendly resume templates, interview prep guides, and beginner cheat sheets.
+* **[StudentsTips](https://github.com/studentstips/StudentsTips)** — Curated **free AI, Networking, and Quantum Computing certifications** (with clear prerequisites), ATS-friendly resume templates, interview prep guides, and beginner cheat sheets.
 
 ---
 
